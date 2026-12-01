@@ -13,7 +13,9 @@ $-field-padding: 10px;
 $global: (
 	// spacing
 	'padding': $-field-padding,
-	'padding-bottom': (3 * $-field-padding),
+	'padding-bottom': (
+		3 * $-field-padding,
+	),
 	'padding-top': $-field-padding,
 
 	// flex-layout
@@ -37,7 +39,7 @@ $global: (
 	// labels, inputs, error fields, submit button
 	'border': 1px solid #ccc,
 	'border-bottom': null,
-	'border-radius': null
+	'border-radius': null,
 );
 
 @forward 'submit' with (
