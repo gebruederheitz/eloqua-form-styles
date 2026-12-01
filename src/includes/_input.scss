@@ -94,7 +94,8 @@ $vars: ();
 		background-size: 20px 50%;
 		background-repeat: no-repeat;
 		background-origin: padding-box;
-		padding-right: 20px;
+		padding-right: calc(16px + 3ch);
+		text-overflow: ellipsis;
 	}
 
 	&.validation-passed {

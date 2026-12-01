@@ -21,6 +21,7 @@ $vars: ();
 	flex: -get('flex');
 	justify-content: -get('justify');
 	min-width: -get('min-width');
+	max-width: 100%;
 	padding: _get('padding-top') -get('padding') -get('padding-bottom');
 	transition: all 200ms ease 210ms;
 
